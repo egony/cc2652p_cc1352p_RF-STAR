@@ -54,7 +54,6 @@ Sources you can download [here](https://github.com/egony/egony.github.io/blob/ma
   - MAX_RTG_ENTRIES=150
   - NWK_MAX_DEVICE_LIST=100
   - NVOCMP_NVPAGES=5
-  - HEAPMGR_SIZE=49152
 - Decrease SRC_RTG_EXPIRY_TIME to 2 (heap capacity limitation)
 - Increase UART RX buffer 32 -> 256
 - LEDs activity: added NV events. Without it coordinator looks like dead when started/stopped :)
