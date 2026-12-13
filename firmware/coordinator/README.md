@@ -57,8 +57,8 @@ Sources you can download [here](https://github.com/egony/egony.github.io/blob/ma
 - Decrease SRC_RTG_EXPIRY_TIME to 2 (heap capacity limitation)
 - Increase UART RX buffer 32 -> 256
 - LEDs activity: added NV events. Without it coordinator looks like dead when started/stopped :)
--
-- ### 2026-01-02
+
+### 2026-01-02
 
 - SDK 8.32.00.07
 - Green LED mode changed to OFF when joining disabled
